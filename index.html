@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>King Harbor Capital</title>
-  <meta name="description" content="King Harbor Capital — site under construction.">
+  <meta name="description" content="King Harbor Capital, site under construction.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="favicon-180.png">
   <style>
@@ -84,12 +84,20 @@
     }
     a.email:hover { background: var(--gold); color: var(--navy); }
     footer {
-      margin-top: 48px;
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(192, 162, 114, 0.25);
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      color: rgba(255, 255, 255, 0.28);
+      font-size: 12.5px;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
+      color: rgba(255, 255, 255, 0.72);
     }
+    footer p { font-size: inherit; line-height: inherit; color: inherit; margin-bottom: 0; }
+    footer .addr { margin-bottom: 2px; }
+    footer .label { color: var(--gold); font-weight: 600; margin-right: 4px; }
+    footer .legal { margin-top: 14px; }
+    footer .ehl { margin-top: 6px; color: rgba(255, 255, 255, 0.6); }
   </style>
 </head>
 <body>
@@ -99,9 +107,14 @@
     <h1>King Harbor Capital</h1>
     <div class="tag">We're under construction</div>
     <div class="rule" aria-hidden="true"></div>
-    <p>Our site is being prepared. Please check back soon, or reach us at the address below.</p>
+    <p>Our site is being prepared. Please check back soon, or reach us at info@kingharborcapital.com.</p>
     <a class="email" href="mailto:info@kingharborcapital.com">info@kingharborcapital.com</a>
-<footer>© King Harbor Capital</footer>
+<footer>
+      <p class="addr"><span class="label">Office:</span> 607 Beryl St Unit 8, Redondo Beach, CA 90277</p>
+      <p class="addr"><span class="label">Mailing:</span> 1732 Aviation Blvd Unit #1718, Redondo Beach, CA 90278</p>
+      <p class="legal">King Harbor Capital Advisors LLC. NMLS ID 2885407. Loans made or arranged pursuant to a California Financing Law license.</p>
+      <p class="ehl">We are an Equal Housing Lender.</p>
+    </footer>
   </main>
 </body>
 </html>
